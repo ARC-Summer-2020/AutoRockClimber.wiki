@@ -15,4 +15,4 @@ What is expected of pull reviewers:
 * 2 reviewers must accept the merge before the merge can be completed
 * Last person to review squash merges, and rebase can only be used upon another reviewer's approval
 
-Code reviewers to be added on every pull request: Matthew Schubring (mattshoobs), Steven Kitscha (13itscha), Tim Kaufenberg (coughenberg)
+Code reviewers to be added on every pull request: Matthew Schubring (mattshoobs), Steven Kitscha (skitscha), Tim Kaufenberg (coughenberg)
