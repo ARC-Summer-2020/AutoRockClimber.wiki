@@ -8,7 +8,7 @@ What is expected of pull requests coming in:
 * Pull request has a short description of what task is accomplished
 * A link to the relevant Jira issue is in the description
 * The pull request is being merged into the correct project branch and NOT master
-> * The code must be contained in a folder for that section of the application to have an ease of finding where code is. For example, code for the decision engine is in the folder named decisionengine.
+     * The code must be contained in a folder for that section of the application to have an ease of finding where code is. For example, code for the decision engine is in the folder named decisionengine.
 * If someone else is needed to be notified of the pull request and not review the code, add them as an assignee
 
 What is expected of pull reviewers:
@@ -20,3 +20,4 @@ What is expected of pull reviewers:
 * Last person to review squash merges, and rebase can only be used upon another reviewer's approval
 
 Code reviewers to be added on every pull request: Matthew Schubring (mattshoobs), Steven Kitscha (skitscha), Tim Kaufenberg (coughenberg)
+The reviewers will get a notification when a pull request is opened. If no one has touched your pull request in 3 days, please send a message to the pull reviewers.
