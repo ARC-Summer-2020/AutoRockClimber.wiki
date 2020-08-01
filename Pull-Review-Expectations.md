@@ -2,9 +2,13 @@
 
 What is expected of pull requests coming in:
 * Code is thoroughly thought out and checked before the reviewers are assigned in order to reduce technical debt
+* Code being submitted is testable
+* The title of the pull request gives a quick glance on the change
+* The branch title is relevant to the story and not a generic branch name
 * Pull request has a short description of what task is accomplished
 * A link to the relevant Jira issue is in the description
 * The pull request is being merged into the correct project branch and NOT master
+> * The code must be contained in a folder for that section of the application to have an ease of finding where code is. For example, code for the decision engine is in the folder named decisionengine.
 * If someone else is needed to be notified of the pull request and not review the code, add them as an assignee
 
 What is expected of pull reviewers:
