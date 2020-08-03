@@ -19,5 +19,6 @@ What is expected of pull reviewers:
 * 2 reviewers must accept the merge before the merge can be completed
 * Last person to review squash merges, and rebase can only be used upon another reviewer's approval
 
-Code reviewers to be added on every pull request: Matthew Schubring (mattshoobs), Steven Kitscha (skitscha), Tim Kaufenberg (coughenberg), Leon Harmon (mr529)
+Notify the code reviewers in the discord channel pull-request-made and they will add themselves to the pull request when they see it. 
+Current pull reviewers: Matthew Schubring (mattshoobs), Steven Kitscha (skitscha), Tim Kaufenberg (coughenberg), Leon Harmon (mr529)
 The reviewers will get a notification when a pull request is opened. If no one has touched your pull request in 3 days, please send a message to the pull reviewers.
